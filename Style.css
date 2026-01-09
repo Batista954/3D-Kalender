@@ -1,0 +1,78 @@
+/* ===============================
+   Algemene stijl en container
+   =============================== */
+
+/* Kalender container */
+.calendar-container {
+  width: 320px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  perspective: 800px; /* 3D effect */
+}
+
+/* Bovenste kolom: maand en jaar */
+.calendar-top {
+  display: flex;
+  justify-content: space-around;
+  background: red;
+  padding: 10px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.calendar-top select {
+  font-size: 16px;
+  font-weight: bold;
+  color: black;
+  background: red;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Datum grid 7x6 */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  padding: 10px;
+  background: linear-gradient(to bottom, #ccc, #fff);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.day {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(to bottom, #ddd, #fff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+  color: black;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transform-style: preserve-3d;
+  transition: transform 0.2s ease;
+}
+
+.day:hover {
+  transform: rotateX(20deg) rotateY(10deg) scale(1.1);
+}
+
+/* Onderste kolom: geselecteerde datum */
+.selected-date {
+  margin-top: 12px;
+  text-align: center;
+  padding: 12px;
+  background: red;
+  color: black;
+  font-weight: bold;
+  border-radius: 0 0 12px 12px;
+}
+

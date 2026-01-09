@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Kalender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calendar-container">
+    <!-- Bovenste kolom: maand en jaar selectie -->
+    <div class="calendar-top">
+      <select id="monthSelect"></select>
+      <select id="yearSelect"></select>
+    </div>
+
+    <!-- Datum grid -->
+    <div class="calendar-grid" id="calendarGrid"></div>
+
+    <!-- Onderste kolom: geselecteerde datum -->
+    <div class="selected-date" id="selectedDate">Geselecteerde datum: Geen</div>
+  </div>
+
+  <!-- Audio element voor klik geluid -->
+  <audio id="clickSound" src="click.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
